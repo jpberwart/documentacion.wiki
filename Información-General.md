@@ -23,5 +23,5 @@ Cuando algún atributo no esté disponible o no corresponda, dejar como “no ap
 
 # **Variables principales**
 
-`**journey_name:** <producto> (plan | plan nueva linea | plan portabilidad ) 
-**journey_name:** <producto> (plan | plan nueva linea | plan portabilidad ) `
+`journey_name:(plan | plan nueva linea | plan portabilidad ) 
+journey_name: (plan | plan nueva linea | plan portabilidad ) `
