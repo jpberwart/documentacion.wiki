@@ -35,6 +35,7 @@ journey_type: '<describe la instancia en la que se encuentra el usuario>'// (int
 
 ***
 
+## Evento de carga: Page Load
 
 # Ejemplo de Documento
 
