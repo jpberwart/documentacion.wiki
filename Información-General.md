@@ -23,6 +23,4 @@ Cuando algún atributo no esté disponible o no corresponda, dejar como “no ap
 
 **Variables principales**
 
-`journey_name: <producto> (plan | plan nueva linea | plan portabilidad )
-journey_type : <describe la instancia en la que se encuentra el usuario> (interes | solicitud | transaccion)
-page_type: <tipo de página> (catalogo | ficha producto | registro | carrito compra | checkout | purchase | error). `
+`journey_name: <producto> (plan | plan nueva linea | plan portabilidad ) `
