@@ -56,8 +56,8 @@ window.dataLayer.push({
         'form_name': '<nombre formulario>’, //ej. ‘estas solicitando plan 60gb’
         'form_type':'flujo digital',
         'form_step_name': 'plan < paso 0> - <form name> - <visitor_type>',
-        'journey_name’: ‘plan’,
+        'journey_name': ‘plan’,
         'journey_type':'solicitud',
-        'visitor_type: 'nuevo cliente',
+        'visitor_type': 'nuevo cliente',
 });
 ```
