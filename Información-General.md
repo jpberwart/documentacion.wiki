@@ -38,7 +38,7 @@ journey_type: '<describe la instancia en la que se encuentra el usuario>'// (int
 
 # Ejemplo de Documento
 
-![](/blob/main/IMG1.png)
+![](https://github.com/jpberwart/documentacion/blob/main/IMG1.png)
 
 ```javascript
 window.dataLayer.push({
