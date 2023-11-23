@@ -23,22 +23,12 @@ Cuando algún atributo no esté disponible o no corresponda, dejar como “no ap
 
 # **Variables principales**
 ```javascript
-journey_name ‘<producto>’ (plan | plan nueva linea | plan portabilidad ) 
-journey_type ‘<describe la instancia en la que se encuentra el usuario>’ (interes | solicitud | transaccion).
-page_type '<tipo de página>' (catalogo | ficha producto | registro | carrito compra | checkout | purchase | error). 
-page_name '<título de la pagina o h1>'
-origen '<origen del flujo>' (app | mientel | entel). 
-mercado pe
-segmento po-ss
-page_owner público
-eventPlan: '<plan seleccionado>' | no aplica.
-price: '<precio plan>' | no aplica.
-offer_type: ‘<oferta plan>’ | no aplica.
-visitor_type: ‘<tipo de visitante>’ (cliente | nuevo cliente).
-form_name: ‘<nombre del formulario>’ 
-form_type:  ‘<tipo de flujo>’ (flujo digital | c2c)
-form_step_name: <numero paso pantalla UX> - <form name> - <visitor_type>', 
-nombre:‘<nombre + apellido>’
-
-
+journey_name: '<producto>' // (plan | plan nueva linea | plan portabilidad ) 
+journey_type: '<describe la instancia en la que se encuentra el usuario>'// (interes | solicitud | transaccion)
+journey_name: '<producto>' // (plan | plan nueva linea | plan portabilidad ) 
+journey_type: '<describe la instancia en la que se encuentra el usuario>'// (interes | solicitud | transaccion)
+journey_name: '<producto>' // (plan | plan nueva linea | plan portabilidad ) 
+journey_type: '<describe la instancia en la que se encuentra el usuario>'// (interes | solicitud | transaccion)
+journey_name: '<producto>' // (plan | plan nueva linea | plan portabilidad ) 
+journey_type: '<describe la instancia en la que se encuentra el usuario>'// (interes | solicitud | transaccion)
 ```
