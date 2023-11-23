@@ -37,7 +37,7 @@ journey_type: '<describe la instancia en la que se encuentra el usuario>'// (int
 
 
 # Ejemplo de Documento
-
+[[/IMG1.png|ALT TEXT]]
 ```javascript
 window.dataLayer.push({
 	'event': 'GARDNIevent',
