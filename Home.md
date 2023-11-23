@@ -1,13 +1,13 @@
 # Indicaciones principales
 1. Todo debe estar implementado en minúscula, sin tilde ni caracteres especiales.
-2. Los escrito entre los símbolos “< >” son valores referenciales que deben ser reemplazados por el valor real
+2. Los escrito entre los símbolos **“< >” **son valores referenciales que deben ser reemplazados por el valor real
 3. El precio del producto debe estar sin separador de miles, y en caso de que exista algún decimal, el separador es el punto.
 
-El campo event es el activador, en donde GARDevent se utiliza cuando queremos información al momento de realizar una acción como go to, click to action, interactio y GARDNIevent se utiliza cuando queremos rescatar alguna información de la pantalla.
+El campo event es el activador, en donde **GARDevent **se utiliza cuando queremos información al momento de realizar una acción como go to, click to action, interactio y **GARDNIevent **se utiliza cuando queremos rescatar alguna información de la pantalla.
 
-El campo eventCategory, permite agrupar los eventos pertenecientes a una seccion. Para ello se definen las siguientes taxonomías (según correspondan). Ejemplo:  planesv2 - ‘seccion’  // esto dependerá de la sección del flujo donde me encuentre
+El campo **eventCategory**, permite agrupar los eventos pertenecientes a una seccion. Para ello se definen las siguientes taxonomías (según correspondan). Ejemplo: ** planesv2 - ‘seccion’ ** // esto dependerá de la sección del flujo donde me encuentre
 
-El campo eventAction está destinado para la acción que se quiera medir en su momento. Para ellos tenemos definidos los siguientes valores:
+El campo ** eventAction ** está destinado para la acción que se quiera medir en su momento. Para ellos tenemos definidos los siguientes valores:
 
 * **go to**, cuando la acción es un click en un enlace que lleva a otra página
 * **click to action**, cuando el click lleva al usuario a una acción (descargar archivo, llenar un formulario, etc.)
@@ -18,5 +18,7 @@ El campo **eventLabel**, permite identificar el nivel donde se encuentra el usua
 
 Cuando algún atributo no esté disponible o no corresponda, dejar como “no aplica” (minúsculas)
 ``
+
+
 
 
