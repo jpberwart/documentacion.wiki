@@ -32,3 +32,28 @@ journey_type: '<describe la instancia en la que se encuentra el usuario>'// (int
 journey_name: '<producto>' // (plan | plan nueva linea | plan portabilidad ) 
 journey_type: '<describe la instancia en la que se encuentra el usuario>'// (interes | solicitud | transaccion)
 ```
+
+# Ejemplo de Documento
+```javascript
+window.dataLayer.push({
+	'event': 'GARDNIevent',
+        ‘eventCategory’: ‘planes - ¿como quieres contratar?‘,
+        ‘eventAction’: ‘info’,
+        ‘eventLabel’: ‘carga’ 
+        'origen':'<origen flujo>', // según parámetro de origen en url 
+        'segmento': 'po',
+        'mercado': 'pe',
+        'page_owner': 'publico',
+        ‘eventPlan’: '<nombre plan seleccionado>',
+        ‘description’: ‘<descripcion plan>’,
+        ‘price’: ‘<precio del plan seleccionado oferta>’,
+        'plan_subprice': ‘<precio del plan seleccionado normal>’,
+        ‘type_offer’: ‘<oferta al contratar plan>’, //ej. 25% dcto exclusivo online
+        'form_name': '<nombre formulario>’, //ej. ‘estas solicitando plan 60gb’
+        'form_type':'flujo digital',
+        'form_step_name': 'plan < paso 0> - <form name> - <visitor_type>',
+        'journey_name’: ‘plan’,
+        'journey_type':'solicitud',
+        'visitor_type: 'nuevo cliente',
+});
+```
