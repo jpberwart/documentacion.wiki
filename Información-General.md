@@ -35,11 +35,13 @@ journey_type: '<describe la instancia en la que se encuentra el usuario>'// (int
 
 ***
 
-## Evento de carga: Page Load
+
 
 # Ejemplo de Documento
 
 ![](https://github.com/jpberwart/documentacion/blob/main/IMG1.png)
+
+## Evento de carga: Page Load
 
 ```javascript
 window.dataLayer.push({
