@@ -33,7 +33,11 @@ journey_name: '<producto>' // (plan | plan nueva linea | plan portabilidad )
 journey_type: '<describe la instancia en la que se encuentra el usuario>'// (interes | solicitud | transaccion)
 ```
 
+***
+
+
 # Ejemplo de Documento
+
 ```javascript
 window.dataLayer.push({
 	'event': 'GARDNIevent',
